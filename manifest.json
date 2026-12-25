@@ -1,0 +1,9 @@
+{
+  "name": "LucidCarsSurviveAt6AM",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/baerchen201/LucidCarsSurviveAt6AM",
+  "description": "Very simple mod that allows you to survive at 6AM instead of dying",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}
